@@ -11,7 +11,7 @@ export const BRAND = {
   site: 'https://www.techtycoon.in',
   academyUrl: 'https://academy.techtycoon.in',
   liveUrl: 'https://course.techtycoon.in',
-  email: 'supportechtycoon@gmail.com',
+  email: 'support@techtycoon.in',
   phone: '+91 75581 33039',
   phoneHref: 'tel:+917558133039',
   contactPerson: 'Antony Praveen',
