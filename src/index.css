@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Aveton (commercial licence) — drop the licensed files into public/fonts/.
+   One weight is declared across 400–900 so the browser never fakes a bold. */
+@font-face {
+  font-family: 'Aveton';
+  src: url('/fonts/Aveton.woff2') format('woff2'),
+       url('/fonts/Aveton.woff') format('woff'),
+       url('/fonts/Aveton.otf') format('opentype'),
+       url('/fonts/Aveton.ttf') format('truetype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body { @apply font-sans antialiased; }
+.container-custom { @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8; }
