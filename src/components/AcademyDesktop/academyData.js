@@ -203,7 +203,7 @@ export const PROJECTS = [
 // Social profiles shown in the dock (after the divider). They open in a new tab.
 export const SOCIAL = [
   { id: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/antony-praveen-techtycoon/' },
-  { id: 'youtube', name: 'YouTube', href: 'https://www.youtube.com/@techtycoon_digitalsolutions' },
+  { id: 'youtube', name: 'YouTube', href: 'https://www.youtube.com/@amiable_antony' },
   { id: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/amiableantonypraveen/' },
   { id: 'x', name: 'X', href: 'https://x.com/amiable_antony' },
   { id: 'moj', name: 'Moj', href: 'https://mojapp.in/@amiableantony?referrer=Vc9uFBG-1N3fLjp' },
